@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="missys-app/icon.jpg" width="128" alt="Controller ToolBox icon">
+<img src="icon.jpg" width="128" alt="Controller ToolBox icon">
 
 # Controller ToolBox (CTB)
 
